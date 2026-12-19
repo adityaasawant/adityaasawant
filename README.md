@@ -25,7 +25,7 @@
 
 -  🔭 I’m currently working as a **Senior Machine Learning Engineer** at **Quantiphi**
 
-- 💬 Ask me about **Python, SQL, LangChain, LLM, VLM, RAG Pipeline, AI Agents, Multi-Agent Systems, CI/CD, Nvidia SDKs, Deepstream, Deep Learning, Machine Learning & Artificial Intelligence**
+- 💬 Ask me about **Python, SQL, LLM, VLM, RAG Pipeline, AI Agents, Multi-Agent Systems, CI/CD, Nvidia SDKs, Deepstream, LangChain, Deep Learning, Machine Learning & Artificial Intelligence**
 
 - 📫 How to reach me - **adityasawant759@gmail.com**
 
