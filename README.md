@@ -29,7 +29,7 @@
 
 - 📫 How to reach me - **adityasawant759@gmail.com**
 
-- 📄 Know more about me through [Resume](https://drive.google.com/file/d/16MzVfwzBMvBmDDWLElYyJcJZLCFJ_S_k/view?usp=sharing)
+- 📄 Know more about me through [Resume](https://drive.google.com/file/d/1AT2R-0sMERzHsBf2MrNx2QRn_pwPXT73/view?usp=sharing)
 
 - ⚡ Fun fact **If I was not a Developer I would be an Artist.**
 
